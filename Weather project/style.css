@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.5s;
+}
+
+/* 🌸 Seasons */
+body.summer {
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+body.winter {
+  background: linear-gradient(135deg, #83a4d4, #b6fbff);
+}
+body.monsoon {
+  background: linear-gradient(135deg, #4e54c8, #8f94fb);
+}
+body.spring {
+  background: linear-gradient(135deg, #a8ff78, #78ffd6);
+}
+body.autumn {
+  background: linear-gradient(135deg, #f2994a, #f2c94c);
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 15px;
+}
+
+/* Glass UI */
+.glass {
+  background: rgba(255,255,255,0.15);
+  padding: 22px;
+  border-radius: 20px;
+  backdrop-filter: blur(25px);
+  color: white;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.3);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Search */
+.search-box {
+  display: flex;
+  gap: 10px;
+  position: relative;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+}
+
+#voiceBtn {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+#voiceBtn:hover {
+  transform: scale(1.1);
+}
+
+/* Suggestions */
+#suggestions {
+  position: absolute;
+  top: 50px;
+  width: 100%;
+  background: white;
+  color: black;
+  border-radius: 10px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+#suggestions div {
+  padding: 10px;
+}
+
+#suggestions div:hover {
+  background: #eee;
+}
+
+/* Weather */
+.weather-info {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#temp {
+  font-size: 42px;
+}
+
+.details {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Forecast */
+.forecast {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  margin-top: 15px;
+}
+
+.forecast-day {
+  background: rgba(255,255,255,0.25);
+  padding: 10px;
+  border-radius: 12px;
+  min-width: 80px;
+  text-align: center;
+}
+
+.forecast-day:hover {
+  transform: scale(1.1);
+}
+
+/* Map */
+#map {
+  margin-top: 15px;
+  height: 200px;
+  border-radius: 12px;
+  overflow: hidden;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Weather</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="spring">
+
+<div class="container">
+  <div class="glass">
+
+    <h2>🌤 Smart Weather</h2>
+
+    <!-- Search -->
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Search city...">
+      <button id="voiceBtn">🎤</button>
+      <div id="suggestions"></div>
+    </div>
+
+    <!-- Weather Info -->
+    <div class="weather-info">
+      <h3 id="cityName">City</h3>
+      <h1 id="temp">--°C</h1>
+      <p id="condition">Condition</p>
+
+      <div class="details">
+        <p>💧 <span id="humidity">--</span>%</p>
+        <p>🌬 <span id="wind">--</span></p>
+      </div>
+    </div>
+
+    <!-- Forecast -->
+    <div class="forecast" id="forecast"></div>
+
+    <!-- Map -->
+    <div id="map"></div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
